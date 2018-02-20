@@ -1,0 +1,5 @@
+AdGuard is an open source product, and we use an open bug tracker (GitHub) that you can use to report bugs, create feature requests and keep an eye on the ongoing development.
+
+If you think that AdGuard is not behaving as expected, we would appreciate it if you'd let us know. We collect bug reports sent by users to detect emergencies and other issues.
+
+In order to report a new bug, you'll first need to sign up for a [GitHub account](https://github.com/join). When you have an account, you are ready to [file a new issue](https://github.com/AdguardTeam/AdguardForiOS/issues/new) to our tracker. Please follow the issue template and supply as much information as possible including device, the action you were taking when the issue occurred and also [taking a screenshot](https://www.take-a-screenshot.org/ios.html).
